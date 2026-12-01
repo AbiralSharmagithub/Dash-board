@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Dashboard</title>
+    <!---->
+    <link rel="stylesheet" href="/Css/index.css" />
+    <!--Material Cdn-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <aside>
+        <div class="top">
+          <div class="logo">
+            <span class="material-symbols-outlined"> identity_platform </span>
+            <h2>Ad<span class="danger">min</span></h2>
+          </div>
+          <div class="close" id="close-btn">
+            <span class="material-symbols-outlined"> close_small </span>
+          </div>
+        </div>
+        <div class="sidebar">
+          <a href="#">
+            <span class="material-symbols-outlined"> dashboard </span>
+            <h3>Dashboard</h3>
+          </a>
+          <a href="#" class="active">
+            <span class="material-symbols-outlined"> support_agent </span>
+            <h3>Customer</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> orders </span>
+            <h3>Orders</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> monitoring </span>
+            <h3>Analytics</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> message </span>
+            <h3>Message</h3>
+            <span class="message-count">26</span>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> inventory </span>
+            <h3>Product</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> report </span>
+            <h3>Report</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> settings </span>
+            <h3>Settings</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> add </span>
+            <h3>Add product</h3>
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> logout </span>
+            <h3>Logout</h3>
+          </a>
+        </div>
+      </aside>
+      <!----------End of Aside-------------->
+      <main>
+        <h1>Dashboard</h1>
+        <div class="date">
+          <input type="date" />
+        </div>
+        <div class="insight">
+          <!---Start of SALES--->
+          <div class="sales">
+            <span class="material-symbols-outlined"> analytics </span>
+            <div class="middle">
+              <div class="left">
+                <h3>Total Sales</h3>
+                <h1>$25,024</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle cx="38" cy="38" r="36"></circle>
+                </svg>
+                <div class="number">
+                  <p>81%</p>
+                </div>
+              </div>
+            </div>
+            <small class="text-muted">Last 24 hours</small>
+          </div>
+          <!--End of SALES-->
+          <!---Start of Expenses--->
+          <div class="expenses">
+            <span class="material-symbols-outlined"> bar_chart </span>
+            <div class="middle">
+              <div class="left">
+                <h3>Total Expenses</h3>
+                <h1>$14,160</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle cx="38" cy="38" r="36"></circle>
+                </svg>
+                <div class="number">
+                  <p>62%</p>
+                </div>
+              </div>
+            </div>
+            <small class="text-muted">Last 24 hours</small>
+          </div>
+          <!--End of Expenses-->
+          <!---Start of Income-->
+          <div class="income">
+            <span class="material-symbols-outlined"> stacked_line_chart </span>
+            <div class="middle">
+              <div class="left">
+                <h3>Total Income</h3>
+                <h1>$10,864</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle cx="38" cy="38" r="36"></circle>
+                </svg>
+                <div class="number">
+                  <p>44%</p>
+                </div>
+              </div>
+            </div>
+            <small class="text-muted">Last 24 hours</small>
+          </div>
+          <!---End of Income--->
+        </div>
+      </main>
+      <div>
+        
+      </div>
+    </div>
+  </body>
+</html>
